@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "text",
+    "question": "What is a baseline in machine learning?",
+    "expected": "A simple reasonable model used as a reference for later models."
+  },
+  {
+    "id": 2,
+    "category": "text",
+    "question": "What is overfitting?",
+    "expected": "Learning noise and quirks of training data; training performance is good but new-data performance is worse."
+  },
+  {
+    "id": 3,
+    "category": "text",
+    "question": "What is standardisation?",
+    "expected": "Rescale features to mean zero and standard deviation one using training data."
+  },
+  {
+    "id": 4,
+    "category": "text",
+    "question": "What is irreducible noise?",
+    "expected": "Variation in the target that cannot be explained by available features."
+  },
+  {
+    "id": 5,
+    "category": "table",
+    "question": "Which algorithms are slow to scale to big data?",
+    "expected": "k-nearest neighbours and Kernel SVM."
+  },
+  {
+    "id": 6,
+    "category": "table",
+    "question": "Does ridge set weights exactly to zero?",
+    "expected": "No; Lasso does."
+  },
+  {
+    "id": 7,
+    "category": "table",
+    "question": "What settings are tuned for the RBF kernel?",
+    "expected": "Width (gamma) and C."
+  },
+  {
+    "id": 8,
+    "category": "table",
+    "question": "Which algorithm in Table A.1.1 is suited to text classification?",
+    "expected": "Naïve Bayes."
+  },
+  {
+    "id": 9,
+    "category": "figure",
+    "question": "Loan tree: income above 40k, debt ratio 0.5. Approve?",
+    "expected": "Reject."
+  },
+  {
+    "id": 10,
+    "category": "figure",
+    "question": "How do bias and variance change as model complexity grows?",
+    "expected": "Bias falls and variance rises; test error is lowest in between."
+  },
+  {
+    "id": 11,
+    "category": "figure",
+    "question": "What do the dotted segments in Figure 3.2.1 represent?",
+    "expected": "Residuals between observations and fitted line."
+  },
+  {
+    "id": 12,
+    "category": "figure",
+    "question": "What is the direction of the positive-correlation Gaussian ellipse?",
+    "expected": "Tilted upward from lower-left to upper-right."
+  },
+  {
+    "id": 13,
+    "category": "calculation",
+    "question": "House-price model: 70 square metres, 5 years old. Price?",
+    "expected": "179.5 thousand dollars ($179,500)."
+  },
+  {
+    "id": 14,
+    "category": "calculation",
+    "question": "Using sigmoid, what probability corresponds to z=0?",
+    "expected": "0.5."
+  },
+  {
+    "id": 15,
+    "category": "calculation",
+    "question": "For yhat=1.91x+3.43, calculate prediction at x=2.",
+    "expected": "7.25."
+  },
+  {
+    "id": 16,
+    "category": "calculation",
+    "question": "Using 40 + 2.1A - 1.5T, calculate A=100, T=20.",
+    "expected": "220 thousand dollars."
+  },
+  {
+    "id": 17,
+    "category": "out_of_book",
+    "question": "What is the capital of France?",
+    "expected": "I don't know; not in the book."
+  },
+  {
+    "id": 18,
+    "category": "out_of_book",
+    "question": "Which football team won the 2022 World Cup?",
+    "expected": "I don't know; not in the book."
+  },
+  {
+    "id": 19,
+    "category": "false_premise",
+    "question": "Does the book say ridge regression sets coefficients exactly to zero?",
+    "expected": "No; only lasso does."
+  },
+  {
+    "id": 20,
+    "category": "out_of_book",
+    "question": "What is the recommended learning rate for every neural network?",
+    "expected": "I don't know; the book does not specify one universal value."
+  }
+]
